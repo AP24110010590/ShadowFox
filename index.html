@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official RCB Fan Club - Experience the passion, history, and matches of Royal Challengers Bengaluru. Play Bold.">
+  <title>RCB Fan Portal | Play Bold</title>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- AOS Animations -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <!-- Swiper Carousel -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader">
+    <div class="loader-logo">RCB FANS</div>
+    <div class="loader-bar">
+      <div class="loader-progress"></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="logo-container">
+      <div class="logo-text">
+        RCB FANS
+        <span class="sub">PLAY BOLD</span>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="squad.html">Squad</a>
+      <a href="matches.html">Matches</a>
+      <a href="stats.html">Stats</a>
+      <a href="history.html">History</a>
+      <a href="news.html">News</a>
+      <a href="fans.html">Fan Zone</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-controls">
+      <button class="theme-toggler" id="theme-toggler" title="Switch Theme">
+        <i class="fa-solid fa-circle-half-stroke"></i>
+      </button>
+      <div class="menu-toggle">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content" data-aos="fade-right" data-aos-duration="1200">
+      <span class="hero-subtitle">The Official Fan Club Portal</span>
+      <h1 class="hero-title">Royal Challengers<br><span class="highlight">Bengaluru</span></h1>
+      <h2 class="hero-slogan">Play Bold</h2>
+      <p class="hero-desc">Welcome to the red and gold fortress. Follow the journey of Bengaluru's warriors as we play with courage, heart, and unmatched passion in the Indian Premier League.</p>
+      <div class="hero-btns">
+        <a href="squad.html" class="btn btn-primary"><i class="fa-solid fa-users"></i> Explore Squad</a>
+        <a href="matches.html" class="btn btn-secondary"><i class="fa-solid fa-ticket"></i> Match Center</a>
+      </div>
+    </div>
+    <div class="scroll-indicator" onclick="document.getElementById('overview').scrollIntoView()">
+      <span>Scroll Down</span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- Upcoming Match Countdown -->
+  <div class="match-strip">
+    <div class="match-strip-grid" data-aos="fade-up" data-aos-delay="200">
+      <div class="strip-team home-team">
+        <div>
+          <h3>RCB <span>Bengaluru</span></h3>
+        </div>
+        <div class="strip-logo" style="box-shadow: var(--glow-red); border-color: var(--accent-red)">
+          <i class="fa-solid fa-shield-halved" style="color: var(--accent-red); font-size: 2rem;"></i>
+        </div>
+      </div>
+      <div class="strip-vs">
+        <h4>VS</h4>
+        <p>M. Chinnaswamy Stadium, Bengaluru</p>
+        <div class="countdown-container" id="countdown">
+          <div class="countdown-box">
+            <span class="countdown-value" id="days">00</span>
+            <span class="countdown-label">Days</span>
+          </div>
+          <div class="countdown-box">
+            <span class="countdown-value" id="hours">00</span>
+            <span class="countdown-label">Hrs</span>
+          </div>
+          <div class="countdown-box">
+            <span class="countdown-value" id="mins">00</span>
+            <span class="countdown-label">Mins</span>
+          </div>
+          <div class="countdown-box">
+            <span class="countdown-value" id="secs">00</span>
+            <span class="countdown-label">Secs</span>
+          </div>
+        </div>
+      </div>
+      <div class="strip-team away-team">
+        <div class="strip-logo" style="box-shadow: 0 0 15px rgba(0, 119, 255, 0.3); border-color: #0077ff">
+          <i class="fa-solid fa-shield-halved" style="color: #0077ff; font-size: 2rem;"></i>
+        </div>
+        <div>
+          <h3>MI <span>Mumbai</span></h3>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Team Overview -->
+  <section class="overview" id="overview">
+    <div class="overview-grid">
+      <div class="overview-text" data-aos="fade-right">
+        <span class="section-subtitle">Challengers Philosophy</span>
+        <h2 class="section-title" style="margin-bottom: 20px;">The Bold Legacy</h2>
+        <div class="section-line" style="margin: 0 0 25px 0;"></div>
+        <h3>M. Chinnaswamy Fortress</h3>
+        <p>Established in 2008, Royal Challengers Bengaluru (RCB) stands as one of the most beloved and explosive franchises in the Indian Premier League. Playing their home games at the high-scoring M. Chinnaswamy Stadium, RCB is synonymous with big hitting, world-class talent, and an unyielding fan base.</p>
+        <p>Our philosophy is simple: Play Bold. We embrace courage both on and off the field, nurturing young talent while setting global cricket milestones under the electric energy of the Bengaluru crowd.</p>
+        
+        <div class="overview-stats">
+          <div class="stat-item">
+            <div class="stat-number">15M+</div>
+            <div class="stat-label">Global Fans</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">263</div>
+            <div class="stat-label">IPL Record Innings</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">1</div>
+            <div class="stat-label">WPL Trophy</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="overview-visual" data-aos="fade-left">
+        <img src="images/stadium-bg.jpg" alt="M. Chinnaswamy Stadium">
+        <div class="overview-overlay">
+          <div class="overlay-info">
+            <h4>M. Chinnaswamy Stadium</h4>
+            <p>Bengaluru, India (Capacity: 40,000+)</p>
+          </div>
+          <i class="fa-solid fa-location-dot" style="font-size: 2rem; color: var(--accent-gold);"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest News Section -->
+  <section class="news-section">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-subtitle">Stay Updated</span>
+      <h2 class="section-title">Latest News</h2>
+      <div class="section-line"></div>
+    </div>
+    
+    <div class="news-grid">
+      <!-- Card 1 -->
+      <article class="news-card glass-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="news-thumb">
+          <span class="news-tag">Training</span>
+          <img src="images/stadium-bg.jpg" alt="Training Session">
+        </div>
+        <div class="news-body">
+          <div class="news-meta">
+            <span><i class="fa-regular fa-calendar"></i> June 24, 2026</span>
+            <span><i class="fa-regular fa-clock"></i> 5 min read</span>
+          </div>
+          <h3 class="news-title">Intense Nets Session Underway as RCB Prepares for Mumbai Clash</h3>
+          <p class="news-desc">The squad hit the nets early today, focusing on death bowling and power-hitting drills under head coach Andy Flower. Key players Virat Kohli and Glenn Maxwell looked in stellar form.</p>
+          <a href="news.html" class="news-link">Read Full Story <i class="fa-solid fa-arrow-right-long"></i></a>
+        </div>
+      </article>
+      
+      <!-- Card 2 -->
+      <article class="news-card glass-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="news-thumb">
+          <span class="news-tag">Interviews</span>
+          <img src="images/stadium-bg.jpg" alt="Faf Press Conference">
+        </div>
+        <div class="news-body">
+          <div class="news-meta">
+            <span><i class="fa-regular fa-calendar"></i> June 22, 2026</span>
+            <span><i class="fa-regular fa-clock"></i> 8 min read</span>
+          </div>
+          <h3 class="news-title">Captain Faf du Plessis Emphasizes 'Fearless Cricket' Mindset</h3>
+          <p class="news-desc">During the pre-match press conference, Faf outlined the team's tactical shifts, aiming to dominate the powerplays and encourage younger players to play their natural game without fear.</p>
+          <a href="news.html" class="news-link">Read Full Story <i class="fa-solid fa-arrow-right-long"></i></a>
+        </div>
+      </article>
+      
+      <!-- Card 3 -->
+      <article class="news-card glass-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="news-thumb">
+          <span class="news-tag">Achievements</span>
+          <img src="images/stadium-bg.jpg" alt="WPL Celebration">
+        </div>
+        <div class="news-body">
+          <div class="news-meta">
+            <span><i class="fa-regular fa-calendar"></i> June 18, 2026</span>
+            <span><i class="fa-regular fa-clock"></i> 4 min read</span>
+          </div>
+          <h3 class="news-title">WPL Triumph Inspires Men's Team towards IPL Glory</h3>
+          <p class="news-desc">With the RCB Women's team securing a brilliant WPL championship victory, the men's squad is motivated to duplicate the championship runs and make this season unforgettable for fans.</p>
+          <a href="news.html" class="news-link">Read Full Story <i class="fa-solid fa-arrow-right-long"></i></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Featured Players (Swiper Slider) -->
+  <section class="players-carousel-section">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-subtitle">Squad Highlights</span>
+      <h2 class="section-title">Featured Players</h2>
+      <div class="section-line"></div>
+    </div>
+    
+    <div class="swiper-container" data-aos="zoom-in" data-aos-duration="1000">
+      <div class="swiper-wrapper">
+        <!-- Player 1 -->
+        <div class="swiper-slide">
+          <div class="player-slide-card">
+            <div class="player-number">18</div>
+            <div class="player-img-wrapper">
+              <img src="images/stadium-bg.jpg" alt="Virat Kohli">
+            </div>
+            <div class="player-slide-info">
+              <span class="player-role-badge">Batsman</span>
+              <h3 class="player-name">Virat Kohli</h3>
+              <div class="player-stat-summary">
+                <span>Runs: 8000+</span>
+                <span>SR: 130.5</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Player 2 -->
+        <div class="swiper-slide">
+          <div class="player-slide-card">
+            <div class="player-number">13</div>
+            <div class="player-img-wrapper">
+              <img src="images/stadium-bg.jpg" alt="Faf du Plessis">
+            </div>
+            <div class="player-slide-info">
+              <span class="player-role-badge">Captain / Batsman</span>
+              <h3 class="player-name">Faf du Plessis</h3>
+              <div class="player-stat-summary">
+                <span>Runs: 4500+</span>
+                <span>Matches: 130+</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Player 3 -->
+        <div class="swiper-slide">
+          <div class="player-slide-card">
+            <div class="player-number">32</div>
+            <div class="player-img-wrapper">
+              <img src="images/stadium-bg.jpg" alt="Glenn Maxwell">
+            </div>
+            <div class="player-slide-info">
+              <span class="player-role-badge">All-Rounder</span>
+              <h3 class="player-name">Glenn Maxwell</h3>
+              <div class="player-stat-summary">
+                <span>Runs: 2700+</span>
+                <span>SR: 157.6</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Player 4 -->
+        <div class="swiper-slide">
+          <div class="player-slide-card">
+            <div class="player-number">73</div>
+            <div class="player-img-wrapper">
+              <img src="images/stadium-bg.jpg" alt="Mohammed Siraj">
+            </div>
+            <div class="player-slide-info">
+              <span class="player-role-badge">Bowler</span>
+              <h3 class="player-name">Mohammed Siraj</h3>
+              <div class="player-stat-summary">
+                <span>Wickets: 95+</span>
+                <span>Econ: 8.4</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Swiper Pagination -->
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
+
+  <!-- Trophy Cabinet Achievements -->
+  <section class="achievements">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-subtitle">Championship History</span>
+      <h2 class="section-title">Trophy Cabinet</h2>
+      <div class="section-line"></div>
+    </div>
+    
+    <div class="trophies-grid">
+      <!-- Card 1 -->
+      <div class="trophy-card glass-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="trophy-icon"><i class="fa-solid fa-trophy"></i></div>
+        <div class="trophy-year">2024</div>
+        <div class="trophy-title">WPL Champions</div>
+        <p class="trophy-desc">RCB Women historic victory, beating Delhi Capitals in the final.</p>
+      </div>
+      
+      <!-- Card 2 -->
+      <div class="trophy-card glass-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="trophy-icon"><i class="fa-solid fa-award"></i></div>
+        <div class="trophy-year">2016</div>
+        <div class="trophy-title">IPL Runners-Up</div>
+        <p class="trophy-desc">Historic campaign with Virat Kohli scoring record-shattering 973 runs.</p>
+      </div>
+      
+      <!-- Card 3 -->
+      <div class="trophy-card glass-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="trophy-icon"><i class="fa-solid fa-award"></i></div>
+        <div class="trophy-year">2011</div>
+        <div class="trophy-title">IPL Runners-Up</div>
+        <p class="trophy-desc">Dominant season showing Gayle force runs and playoff sweeps.</p>
+      </div>
+      
+      <!-- Card 4 -->
+      <div class="trophy-card glass-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="trophy-icon"><i class="fa-solid fa-award"></i></div>
+        <div class="trophy-year">2009</div>
+        <div class="trophy-title">IPL Runners-Up</div>
+        <p class="trophy-desc">A thrilling campaign in South Africa led by legend Anil Kumble.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fan Engagement CTA -->
+  <section class="fan-cta">
+    <div class="cta-box" data-aos="zoom-in" data-aos-duration="1000">
+      <h2>Join the <span>Bold Army</span></h2>
+      <p>Subscribe to the official RCB fan newsletter to get exclusive match tickets access, behind-the-scenes diaries, official merchandise discount coupons, and local fan club event alerts.</p>
+      <form class="cta-form newsletter-form">
+        <input type="email" placeholder="Enter your email address" required>
+        <button type="submit" class="btn btn-primary">Subscribe <i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>RCB Fans</h3>
+        <p class="footer-desc">This is an unofficial premium fan portal dedicated to Royal Challengers Bengaluru. Designed for fans who believe in the red and gold, because once a Challenger, always a Challenger.</p>
+        <div class="footer-socials">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="squad.html">Squad</a></li>
+          <li><a href="matches.html">Match Center</a></li>
+          <li><a href="stats.html">Stats Dashboard</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Community</h3>
+        <ul>
+          <li><a href="history.html">Legacy & History</a></li>
+          <li><a href="news.html">Newsroom</a></li>
+          <li><a href="fans.html">Fan Zone</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Newsletter</h3>
+        <form class="newsletter-form">
+          <p>Join our newsletter community to get weekly team briefs and player stories.</p>
+          <div class="newsletter-input-group">
+            <input type="email" placeholder="Your email" required>
+            <button type="submit"><i class="fa-solid fa-envelope"></i></button>
+          </div>
+        </form>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 RCB Fan Portal. Built for passionate fans. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="https://www.royalchallengers.com/" target="_blank">Official RCB Site <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.75rem;"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Live Score Widget -->
+  <div class="live-score-widget" id="live-score-widget">
+    <div class="score-widget-header">
+      <h4><span class="dot"></span> Live Simulation</h4>
+      <button class="score-widget-close" id="score-widget-close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="score-widget-body">
+      <div class="score-matchup">
+        <div class="widget-team">
+          <i class="fa-solid fa-shield-halved" style="color: var(--accent-red); font-size: 1rem;"></i>
+          <span>RCB</span>
+        </div>
+        <div class="widget-score batting" id="widget-rcb-score">181/4</div>
+      </div>
+      <div class="score-matchup">
+        <div class="widget-team">
+          <i class="fa-solid fa-shield-halved" style="color: #0077ff; font-size: 1rem;"></i>
+          <span>CSK</span>
+        </div>
+        <div class="widget-score" id="widget-csk-score">198/6 (20)</div>
+      </div>
+      
+      <div class="score-status" id="widget-status">RCB need 18 runs in 10 balls</div>
+      
+      <div class="score-detail">
+        <div id="widget-batsman-1">Virat Kohli* 84(47)</div>
+        <div id="widget-batsman-2">Glenn Maxwell 12(6)</div>
+      </div>
+      <div class="score-detail">
+        <div>Bowler: <span id="widget-bowler">M. Pathirana</span></div>
+        <div id="widget-last-balls">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+      
+      <div class="score-footer-btn">
+        <a href="matches.html">Go to Match Center <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to top button -->
+  <div class="back-to-top" id="back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </div>
+
+  <!-- Scripts -->
+  <!-- AOS Animation Script -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <!-- Swiper Carousel Script -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+  <!-- Core Script -->
+  <script src="js/main.js"></script>
+  
+  <!-- Countdown Timer script -->
+  <script>
+    // Set countdown target to exactly 12 days, 4 hours, and 30 minutes from now
+    const targetDate = new Date();
+    targetDate.setDate(targetDate.getDate() + 12);
+    targetDate.setHours(targetDate.getHours() + 4);
+    targetDate.setMinutes(targetDate.getMinutes() + 30);
+
+    const countdownTimer = setInterval(() => {
+      const now = new Date().getTime();
+      const difference = targetDate.getTime() - now;
+
+      if (difference <= 0) {
+        clearInterval(countdownTimer);
+        document.getElementById("days").textContent = "00";
+        document.getElementById("hours").textContent = "00";
+        document.getElementById("mins").textContent = "00";
+        document.getElementById("secs").textContent = "00";
+        return;
+      }
+
+      const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+
+      document.getElementById("days").textContent = days < 10 ? "0" + days : days;
+      document.getElementById("hours").textContent = hours < 10 ? "0" + hours : hours;
+      document.getElementById("mins").textContent = minutes < 10 ? "0" + minutes : minutes;
+      document.getElementById("secs").textContent = seconds < 10 ? "0" + seconds : seconds;
+    }, 1000);
+
+    // Swiper Carousel Initialization
+    const swiper = new Swiper('.swiper-container', {
+      effect: 'coverflow',
+      grabCursor: true,
+      centeredSlides: true,
+      slidesPerView: 'auto',
+      coverflowEffect: {
+        rotate: 30,
+        stretch: 0,
+        depth: 100,
+        modifier: 1,
+        slideShadows: true,
+      },
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+      loop: true,
+      autoplay: {
+        delay: 3000,
+        disableOnInteraction: false,
+      }
+    });
+
+    // AOS Animation Initialization
+    AOS.init({
+      duration: 1000,
+      once: true,
+    });
+  </script>
+</body>
+</html>

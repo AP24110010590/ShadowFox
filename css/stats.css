@@ -1,0 +1,231 @@
+/* 
+=========================================
+  ROYAL CHALLENGERS BENGALURU - STATS
+  Statistics Dashboard Stylesheet
+=========================================
+*/
+
+/* --- Top Metrics --- */
+.metrics-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-bottom: 50px;
+}
+
+.metric-card {
+  text-align: center;
+  padding: 25px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-glass);
+}
+
+.metric-icon {
+  font-size: 2rem;
+  color: var(--accent-gold);
+  margin-bottom: 12px;
+  text-shadow: var(--glow-gold);
+}
+
+.metric-card.critical .metric-icon {
+  color: var(--accent-red);
+  text-shadow: var(--glow-red);
+}
+
+.metric-value {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.2;
+}
+
+.metric-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  letter-spacing: 1px;
+  margin-top: 5px;
+}
+
+/* --- Charts Grid --- */
+.charts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.chart-card {
+  padding: 30px;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.chart-header h3 {
+  font-size: 1.25rem;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+}
+
+.chart-filters {
+  display: flex;
+  gap: 8px;
+}
+
+.chart-filter-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-glass);
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.chart-filter-btn:hover,
+.chart-filter-btn.active {
+  background: var(--accent-red);
+  color: #fff;
+  border-color: var(--accent-red);
+}
+
+.chart-container {
+  position: relative;
+  height: 320px;
+  width: 100%;
+}
+
+/* --- Stats Leaderboard Tables --- */
+.tables-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.stats-table-card h3 {
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  margin-bottom: 25px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table.stats-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+table.stats-table th {
+  border-bottom: 2px solid var(--border-glass);
+  padding: 12px 15px;
+  color: var(--accent-red);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+table.stats-table td {
+  padding: 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+table.stats-table tr:hover td {
+  background: rgba(255, 255, 255, 0.02);
+  color: #fff;
+}
+
+table.stats-table tr:last-child td {
+  border-bottom: none;
+}
+
+table.stats-table td.player-name-cell {
+  font-weight: 700;
+  color: #fff;
+}
+
+table.stats-table td.highlight-num {
+  font-weight: 800;
+  color: var(--accent-gold);
+}
+
+/* --- Partnerships list --- */
+.partnerships-section {
+  margin-top: 60px;
+}
+
+.partnerships-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.partnership-card {
+  text-align: center;
+  padding: 25px;
+}
+
+.partner-wicket {
+  font-size: 0.85rem;
+  color: var(--accent-red);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.partner-runs {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: var(--accent-gold);
+  margin: 8px 0;
+  text-shadow: var(--glow-gold);
+}
+
+.partner-players {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #fff;
+  margin-bottom: 5px;
+}
+
+.partner-opp {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 1024px) {
+  .metrics-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+  .tables-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .partnerships-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .metrics-row {
+    grid-template-columns: 1fr;
+  }
+}

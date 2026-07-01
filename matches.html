@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official schedule, fixtures, and results of Royal Challengers Bengaluru. Interactive match calendar and scorecards.">
+  <title>RCB Matches | Schedule & Results</title>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- AOS Animations -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/matches.css">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader">
+    <div class="loader-logo">MATCHES</div>
+    <div class="loader-bar">
+      <div class="loader-progress"></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="logo-container">
+      <div class="logo-text">
+        RCB FANS
+        <span class="sub">PLAY BOLD</span>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="squad.html">Squad</a>
+      <a href="matches.html" class="active">Matches</a>
+      <a href="stats.html">Stats</a>
+      <a href="history.html">History</a>
+      <a href="news.html">News</a>
+      <a href="fans.html">Fan Zone</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-controls">
+      <button class="theme-toggler" id="theme-toggler" title="Switch Theme">
+        <i class="fa-solid fa-circle-half-stroke"></i>
+      </button>
+      <div class="menu-toggle">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <h1 data-aos="zoom-in">Match Center</h1>
+    <p data-aos="fade-up" data-aos-delay="200">Fixtures, Scorecards, & Live Venue Highlights</p>
+  </section>
+
+  <!-- Featured Match Center -->
+  <section class="featured-match">
+    <div class="featured-match-card glass-card" data-aos="fade-up">
+      <div class="featured-header">
+        <span class="live-badge">Next Match</span> Blockbuster Showdown
+      </div>
+      
+      <div class="featured-teams">
+        <div class="feat-team">
+          <div class="feat-logo" style="border-color: var(--accent-red); box-shadow: var(--glow-red)">
+            <i class="fa-solid fa-shield-halved" style="color: var(--accent-red); font-size: 2.5rem;"></i>
+          </div>
+          <h3>RCB</h3>
+        </div>
+        <div class="feat-vs">VS</div>
+        <div class="feat-team">
+          <div class="feat-logo" style="border-color: var(--accent-gold); box-shadow: var(--glow-gold)">
+            <i class="fa-solid fa-shield-halved" style="color: var(--accent-gold); font-size: 2.5rem;"></i>
+          </div>
+          <h3>MI</h3>
+        </div>
+      </div>
+      
+      <div class="featured-details">
+        <div class="feat-detail-item">
+          <i class="fa-solid fa-calendar-days"></i>
+          <span>April 02, 2026</span>
+          <span style="font-size: 0.75rem; color: var(--text-muted); display: block;">19:30 IST</span>
+        </div>
+        <div class="feat-detail-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Chinnaswamy Fortress</span>
+          <span style="font-size: 0.75rem; color: var(--text-muted); display: block;">Bengaluru</span>
+        </div>
+        <div class="feat-detail-item">
+          <i class="fa-solid fa-temperature-three-quarters"></i>
+          <span>28°C, Clear Night</span>
+          <span style="font-size: 0.75rem; color: var(--text-muted); display: block;">Humidity: 45%</span>
+        </div>
+      </div>
+      
+      <div class="featured-actions">
+        <button class="btn btn-primary" onclick="openMatchDetails(101, 'upcoming')">View Detailed Matchup</button>
+        <a href="https://www.royalchallengers.com/" target="_blank" class="btn btn-secondary">Book Tickets</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule Tabs and List -->
+  <section class="matches-list-section" style="background: rgba(255,255,255,0.01); border-top: 1px solid var(--border-glass)">
+    <div class="match-tabs">
+      <button class="tab-btn active" id="tab-upcoming">Upcoming Fixtures</button>
+      <button class="tab-btn" id="tab-past">Past Results</button>
+    </div>
+
+    <!-- Match Rows List -->
+    <div class="matches-list" id="matches-list">
+      <!-- Generated dynamically by matches.js -->
+    </div>
+
+    <!-- Calendar & Venues Secondary Grid -->
+    <div class="match-secondary-layout">
+      <!-- Schedule Calendar -->
+      <div class="calendar-card glass-card" data-aos="fade-right">
+        <div class="calendar-header">
+          <span>April 2026 Schedule</span>
+          <i class="fa-solid fa-calendar-days"></i>
+        </div>
+        <div class="calendar-grid" id="calendar-grid">
+          <!-- Calendar Days Header -->
+          <div class="calendar-day-name">Mon</div>
+          <div class="calendar-day-name">Tue</div>
+          <div class="calendar-day-name">Wed</div>
+          <div class="calendar-day-name">Thu</div>
+          <div class="calendar-day-name">Fri</div>
+          <div class="calendar-day-name">Sat</div>
+          <div class="calendar-day-name">Sun</div>
+          <!-- Days injected dynamically -->
+        </div>
+        <div class="calendar-legend">
+          <div class="legend-item">
+            <div class="legend-color" style="background: rgba(236,28,36,0.2); border: 1px solid var(--accent-red)"></div>
+            <span>Match Day (Click to view)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Venue / Pitch Information -->
+      <div class="venue-details" data-aos="fade-left">
+        <h3>Featured Venues</h3>
+        
+        <!-- Venue 1 -->
+        <div class="venue-card-small glass-card">
+          <div class="venue-thumb-small">
+            <img src="images/stadium-bg.jpg" alt="Chinnaswamy Stadium">
+          </div>
+          <div class="venue-info-small">
+            <h4>M. Chinnaswamy Stadium</h4>
+            <p>Bengaluru | Capacity: 40,000</p>
+            <span class="pitch-report-tag">Batsmen's Paradise</span>
+          </div>
+        </div>
+        
+        <!-- Venue 2 -->
+        <div class="venue-card-small glass-card">
+          <div class="venue-thumb-small">
+            <img src="images/stadium-bg.jpg" alt="Wankhede Stadium">
+          </div>
+          <div class="venue-info-small">
+            <h4>Wankhede Stadium</h4>
+            <p>Mumbai | Capacity: 33,000</p>
+            <span class="pitch-report-tag">High Bounce & Seam</span>
+          </div>
+        </div>
+        
+        <!-- Venue 3 -->
+        <div class="venue-card-small glass-card">
+          <div class="venue-thumb-small">
+            <img src="images/stadium-bg.jpg" alt="Eden Gardens">
+          </div>
+          <div class="venue-info-small">
+            <h4>Eden Gardens</h4>
+            <p>Kolkata | Capacity: 68,000</p>
+            <span class="pitch-report-tag">Spin Friendly</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>RCB Fans</h3>
+        <p class="footer-desc">This is an unofficial premium fan portal dedicated to Royal Challengers Bengaluru. Designed for fans who believe in the red and gold, because once a Challenger, always a Challenger.</p>
+        <div class="footer-socials">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="squad.html">Squad</a></li>
+          <li><a href="matches.html">Match Center</a></li>
+          <li><a href="stats.html">Stats Dashboard</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Community</h3>
+        <ul>
+          <li><a href="history.html">Legacy & History</a></li>
+          <li><a href="news.html">Newsroom</a></li>
+          <li><a href="fans.html">Fan Zone</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Newsletter</h3>
+        <form class="newsletter-form">
+          <p>Join our newsletter community to get weekly team briefs and player stories.</p>
+          <div class="newsletter-input-group">
+            <input type="email" placeholder="Your email" required>
+            <button type="submit"><i class="fa-solid fa-envelope"></i></button>
+          </div>
+        </form>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 RCB Fan Portal. Built for passionate fans. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="https://www.royalchallengers.com/" target="_blank">Official RCB Site <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.75rem;"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Match Scorecard / Details Modal -->
+  <div class="modal" id="match-modal">
+    <div class="modal-content">
+      <button class="modal-close" id="match-modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <h2 style="font-size: 1.8rem; text-transform: uppercase;" id="modal-match-title">RCB vs MI</h2>
+      <p style="color: var(--accent-gold); font-size: 0.85rem; text-transform: uppercase; margin-bottom: 15px;" id="modal-match-venue">Match 24 | M. Chinnaswamy Stadium</p>
+      
+      <!-- Scorecard details (for past matches) -->
+      <div class="modal-scorecard-container" id="modal-scorecard-container">
+        <!-- Rendered dynamically by matches.js -->
+      </div>
+      
+      <!-- Squads details (for upcoming matches) -->
+      <div class="modal-scorecard-grid" id="modal-scorecard-grid">
+        <div class="scorecard-side">
+          <h4>RCB Squad Core</h4>
+          <ul id="modal-rcb-squad" style="font-size: 0.85rem; list-style: square; padding-left: 15px; color: var(--text-secondary);">
+            <!-- List elements -->
+          </ul>
+        </div>
+        <div class="scorecard-side">
+          <h4>Opponent Squad Core</h4>
+          <ul id="modal-opp-squad" style="font-size: 0.85rem; list-style: square; padding-left: 15px; color: var(--text-secondary);">
+            <!-- List elements -->
+          </ul>
+        </div>
+      </div>
+      
+      <!-- Pitch report (for upcoming matches) -->
+      <div style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5; margin-top: 15px;" id="modal-pitch-report">
+        <!-- Pitch info -->
+      </div>
+
+      <div class="modal-match-summary-block" id="modal-status-block">
+        Fast Selling
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Live Score Widget -->
+  <div class="live-score-widget" id="live-score-widget">
+    <!-- Populated globally by main.js -->
+  </div>
+
+  <!-- Back to top button -->
+  <div class="back-to-top" id="back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/matches.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+    });
+  </script>
+</body>
+</html>

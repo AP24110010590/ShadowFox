@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Challengers Fan Cave - Interactive polls, match prediction forums, team chants, and exclusive wallpapers download.">
+  <title>RCB Fan Zone | Challengers Fan Cave</title>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- AOS Animations -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/fans.css">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader">
+    <div class="loader-logo">FAN ZONE</div>
+    <div class="loader-bar">
+      <div class="loader-progress"></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="logo-container">
+      <div class="logo-text">
+        RCB FANS
+        <span class="sub">PLAY BOLD</span>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="squad.html">Squad</a>
+      <a href="matches.html">Matches</a>
+      <a href="stats.html">Stats</a>
+      <a href="history.html">History</a>
+      <a href="news.html">News</a>
+      <a href="fans.html" class="active">Fan Zone</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-controls">
+      <button class="theme-toggler" id="theme-toggler" title="Switch Theme">
+        <i class="fa-solid fa-circle-half-stroke"></i>
+      </button>
+      <div class="menu-toggle">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <h1 data-aos="zoom-in">Fan Zone</h1>
+    <p data-aos="fade-up" data-aos-delay="200">Commentary Board, Polls, Predictions, & Downloads</p>
+  </section>
+
+  <!-- Fan Interactivity Layout -->
+  <section class="fan-interaction-section">
+    <div class="fan-layout">
+      <!-- Left: Discussion Commentary Chat Board -->
+      <div class="chat-board-card glass-card" data-aos="fade-right">
+        <h3>Bold Commentary Board</h3>
+        <div class="chat-messages-container" id="chat-messages">
+          <!-- Chat messages injected by fans.js -->
+        </div>
+        
+        <div class="chat-inputs">
+          <div class="chat-inputs-row">
+            <input type="text" id="chat-nickname" placeholder="Nickname (e.g. BoldChallenger)" maxlength="20">
+            <span style="font-size: 0.8rem; color: var(--text-muted); align-self: center;">Nickname is optional.</span>
+          </div>
+          <textarea id="chat-message" placeholder="Write your message here... Ee Sala Cup Namde!" maxlength="150"></textarea>
+          <button class="chat-submit-btn" id="chat-submit">Post Message <i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+      </div>
+
+      <!-- Right: Interactive Widgets -->
+      <div class="widget-column" data-aos="fade-left">
+        <!-- Fan Poll Widget -->
+        <div class="poll-widget-card glass-card">
+          <h3 style="font-size: 1.2rem; text-transform: uppercase; color: var(--accent-gold); border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 10px; margin-bottom: 15px;">Fan Poll</h3>
+          <p style="font-size: 0.95rem; font-weight: 700; color: #fff;">Who will win the next match against Mumbai Indians?</p>
+          <div id="poll-container" class="poll-options">
+            <!-- Injected by fans.js -->
+          </div>
+        </div>
+
+        <!-- Match Prediction Card -->
+        <div class="prediction-widget-card glass-card">
+          <h3 style="font-size: 1.2rem; text-transform: uppercase; color: var(--accent-gold); border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 10px; margin-bottom: 15px;">Match Predictions</h3>
+          
+          <form class="prediction-form" id="prediction-form">
+            <div class="prediction-field">
+              <label for="pred-winner">Predicted Winner</label>
+              <select id="pred-winner">
+                <option value="rcb">Royal Challengers Bengaluru</option>
+                <option value="mi">Mumbai Indians</option>
+              </select>
+            </div>
+            
+            <div class="prediction-field">
+              <label for="pred-runs">Top Run Scorer</label>
+              <select id="pred-runs">
+                <option value="Virat Kohli">Virat Kohli (RCB)</option>
+                <option value="Faf du Plessis">Faf du Plessis (RCB)</option>
+                <option value="Rohit Sharma">Rohit Sharma (MI)</option>
+                <option value="Suryakumar Yadav">Suryakumar Yadav (MI)</option>
+              </select>
+            </div>
+            
+            <div class="prediction-field">
+              <label for="pred-wickets">Top Wicket Taker</label>
+              <select id="pred-wickets">
+                <option value="Mohammed Siraj">Mohammed Siraj (RCB)</option>
+                <option value="Jasprit Bumrah">Jasprit Bumrah (MI)</option>
+                <option value="Yash Dayal">Yash Dayal (RCB)</option>
+                <option value="Gerald Coetzee">Gerald Coetzee (MI)</option>
+              </select>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="padding: 10px; font-size: 0.8rem; margin-top: 10px;">Lock Prediction</button>
+          </form>
+
+          <div id="prediction-display" style="display: none;">
+            <!-- Rendered by fans.js -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Team Chants & Wallpapers -->
+    <div class="fans-media-section">
+      <div class="fans-media-grid">
+        <!-- Chants Player -->
+        <div class="chant-card glass-card" data-aos="fade-right">
+          <h3 style="font-size: 1.3rem; text-transform: uppercase; color: var(--accent-gold); border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 10px;">Team Chants</h3>
+          <div class="chant-lyrics-box">
+            <strong>Challenger Anthem Chant</strong>
+            "Red and Gold, Bold and Strong,<br>
+            Under the floodlights where we belong!<br>
+            From Chinnaswamy to the skies above,<br>
+            Bengaluru, you have all our love!<br>
+            Hear the roar, the crown we claim,<br>
+            Play Bold is our battle name!<br>
+            Ee Sala Cup Namde!<br>
+            RCB! RCB! RCB!"
+          </div>
+          
+          <div class="chant-audio-player">
+            <button class="chant-play-btn" id="chant-play-btn" title="Play Chant Simulation"><i class="fa-solid fa-play"></i></button>
+            <div class="chant-player-info">
+              <h4>Official Fan Chant</h4>
+              <span id="chant-status">Audio Paused</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wallpaper Downloads -->
+        <div class="wallpapers-showcase" data-aos="fade-left">
+          <h3 style="font-size: 1.3rem; text-transform: uppercase; color: var(--accent-gold); margin-bottom: 25px;">Challengers Wallpapers</h3>
+          <div class="wallpapers-grid">
+            <!-- Wallpaper 1 -->
+            <div class="wallpaper-card">
+              <div class="wp-thumb">
+                <img src="images/wallpapers/rcb-wp1.jpg" alt="Red Gold Crown Wallpaper">
+                <div class="wp-overlay">
+                  <div class="wp-title">Championship Crown</div>
+                  <div class="wp-actions">
+                    <a href="images/wallpapers/rcb-wp1.jpg" download="rcb_crown_wallpaper.jpg"><i class="fa-solid fa-download"></i> Desktop</a>
+                    <a href="images/wallpapers/rcb-wp1.jpg" download="rcb_crown_wallpaper_mobile.jpg" target="_blank"><i class="fa-solid fa-mobile-screen-button"></i> Mobile</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Wallpaper 2 -->
+            <div class="wallpaper-card">
+              <div class="wp-thumb">
+                <img src="images/stadium-bg.jpg" alt="Chinnaswamy Stadium Night Wallpaper">
+                <div class="wp-overlay">
+                  <div class="wp-title">Fortress Chinnaswamy</div>
+                  <div class="wp-actions">
+                    <a href="images/stadium-bg.jpg" download="chinnaswamy_stadium_wallpaper.jpg"><i class="fa-solid fa-download"></i> Desktop</a>
+                    <a href="images/stadium-bg.jpg" download="chinnaswamy_stadium_wallpaper_mobile.jpg" target="_blank"><i class="fa-solid fa-mobile-screen-button"></i> Mobile</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fan of the Week Showcase -->
+    <div class="fan-week-section">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">Challenger Spotlight</span>
+        <h2 class="section-title">Fan of the Week</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="fan-week-card glass-card" data-aos="zoom-in">
+        <div class="fan-week-avatar">
+          <img src="images/stadium-bg.jpg" alt="Amit Sharma Avatar">
+        </div>
+        <div class="fan-week-content">
+          <span class="fan-week-title">Amit Sharma (Bengaluru)</span>
+          <h3 class="fan-week-name">The Chinnaswamy Roarer</h3>
+          <p class="fan-week-quote">"I haven't missed a single RCB home match at M. Chinnaswamy Stadium since 2012. Win or lose, my blood is Red and Gold!"</p>
+          <p class="fan-week-text">Amit Sharma has been chosen as our Fan of the Week for his exceptional support. Amit is famous among fans in Stand A for carrying a 10-foot RCB flag and keeping the cheers going for all 40 overs of every match. As a reward, Amit will receive a signed jersey from captain Faf du Plessis!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>RCB Fans</h3>
+        <p class="footer-desc">This is an unofficial premium fan portal dedicated to Royal Challengers Bengaluru. Designed for fans who believe in the red and gold, because once a Challenger, always a Challenger.</p>
+        <div class="footer-socials">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="squad.html">Squad</a></li>
+          <li><a href="matches.html">Match Center</a></li>
+          <li><a href="stats.html">Stats Dashboard</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Community</h3>
+        <ul>
+          <li><a href="history.html">Legacy & History</a></li>
+          <li><a href="news.html">Newsroom</a></li>
+          <li><a href="fans.html">Fan Zone</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Newsletter</h3>
+        <form class="newsletter-form">
+          <p>Join our newsletter community to get weekly team briefs and player stories.</p>
+          <div class="newsletter-input-group">
+            <input type="email" placeholder="Your email" required>
+            <button type="submit"><i class="fa-solid fa-envelope"></i></button>
+          </div>
+        </form>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 RCB Fan Portal. Built for passionate fans. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="https://www.royalchallengers.com/" target="_blank">Official RCB Site <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.75rem;"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Live Score Widget -->
+  <div class="live-score-widget" id="live-score-widget">
+    <!-- Populated globally by main.js -->
+  </div>
+
+  <!-- Back to top button -->
+  <div class="back-to-top" id="back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/fans.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+    });
+  </script>
+</body>
+</html>

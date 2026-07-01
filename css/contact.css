@@ -1,0 +1,225 @@
+/* 
+=========================================
+  ROYAL CHALLENGERS BENGALURU - CONTACT
+  Contact & FAQ Stylesheet
+=========================================
+*/
+
+/* --- Split Layout --- */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 50px;
+  margin-bottom: 60px;
+}
+
+.faq-container h3,
+.contact-form-card h3 {
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  margin-bottom: 25px;
+}
+
+/* --- FAQ Accordion System --- */
+.faq-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.faq-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border-glass);
+  border-radius: 6px;
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.faq-question {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #fff;
+  cursor: pointer;
+  user-select: none;
+  transition: var(--transition);
+}
+
+.faq-question i {
+  color: var(--accent-gold);
+  transition: transform 0.3s ease;
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 20px;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  transition: max-height 0.4s ease, padding 0.4s ease;
+}
+
+/* Active State */
+.faq-item.active {
+  border-color: var(--accent-red);
+}
+
+.faq-item.active .faq-question {
+  color: var(--accent-gold);
+}
+
+.faq-item.active .faq-question i {
+  transform: rotate(180deg);
+  color: var(--accent-red);
+}
+
+.faq-item.active .faq-answer {
+  max-height: 180px; /* Large enough for answers */
+  padding-bottom: 20px;
+}
+
+/* --- Contact Form --- */
+.contact-form-card {
+  padding: 30px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 12px 15px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-glass);
+  border-radius: 5px;
+  color: #fff;
+  font-family: var(--font-primary);
+  font-size: 0.9rem;
+  transition: var(--transition);
+}
+
+.form-group textarea {
+  resize: none;
+  height: 120px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--accent-gold);
+  box-shadow: var(--glow-gold);
+}
+
+/* --- Social Hub Channels Grid --- */
+.social-hub-section {
+  border-top: 1px solid var(--border-glass);
+}
+
+.social-channels-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.social-channel-card {
+  text-align: center;
+  padding: 25px 15px;
+  border-radius: 8px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-glass);
+  transition: var(--transition);
+}
+
+.social-channel-card i {
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+  color: var(--text-secondary);
+}
+
+.social-channel-card h4 {
+  font-size: 1.05rem;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+.social-channel-card span {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  display: block;
+  margin-top: 4px;
+}
+
+/* Hover Colors for Brands */
+.social-channel-card.insta:hover {
+  border-color: #E1306C;
+  box-shadow: 0 0 15px rgba(225, 48, 108, 0.4);
+}
+.social-channel-card.insta:hover i { color: #E1306C; }
+
+.social-channel-card.youtube:hover {
+  border-color: #FF0000;
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.4);
+}
+.social-channel-card.youtube:hover i { color: #FF0000; }
+
+.social-channel-card.twitter:hover {
+  border-color: #1DA1F2;
+  box-shadow: 0 0 15px rgba(29, 161, 242, 0.4);
+}
+.social-channel-card.twitter:hover i { color: #1DA1F2; }
+
+.social-channel-card.fb:hover {
+  border-color: #1877F2;
+  box-shadow: 0 0 15px rgba(24, 119, 242, 0.4);
+}
+.social-channel-card.fb:hover i { color: #1877F2; }
+
+.social-channel-card.official:hover {
+  border-color: var(--accent-gold);
+  box-shadow: var(--glow-gold);
+}
+.social-channel-card.official:hover i { color: var(--accent-gold); }
+
+/* --- Responsive Adaptations --- */
+@media (max-width: 1024px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .social-channels-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .social-channels-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .social-channels-grid {
+    grid-template-columns: 1fr;
+  }
+}

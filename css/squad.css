@@ -1,0 +1,488 @@
+/* 
+=========================================
+  ROYAL CHALLENGERS BENGALURU - SQUAD
+  Squad Page Stylesheet
+=========================================
+*/
+
+/* --- Leadership Spotlight --- */
+.leadership-spotlight {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.leader-card {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  position: relative;
+}
+
+.leader-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: var(--accent-gold);
+  color: var(--bg-primary);
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 4px;
+  letter-spacing: 1px;
+  box-shadow: var(--glow-gold);
+}
+
+.leader-card.coach .leader-badge {
+  background: var(--accent-red);
+  color: #fff;
+  box-shadow: var(--glow-red);
+}
+
+.leader-img-wrapper {
+  width: 180px;
+  height: 200px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border-glass);
+}
+
+.leader-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.leader-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.leader-role {
+  color: var(--accent-gold);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.leader-name {
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.leader-bio {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* --- Filter Panel --- */
+.filter-panel {
+  margin-bottom: 40px;
+}
+
+.filter-bar {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.search-wrapper {
+  position: relative;
+}
+
+.search-wrapper input {
+  width: 100%;
+  padding: 12px 15px 12px 45px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-glass);
+  border-radius: 5px;
+  color: #fff;
+  font-family: var(--font-primary);
+  font-size: 0.95rem;
+  transition: var(--transition);
+}
+
+.search-wrapper input:focus {
+  outline: none;
+  border-color: var(--accent-gold);
+  box-shadow: var(--glow-gold);
+}
+
+.search-wrapper i {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+}
+
+.select-wrapper {
+  position: relative;
+}
+
+.select-wrapper select {
+  width: 100%;
+  padding: 12px 20px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-glass);
+  border-radius: 5px;
+  color: #fff;
+  font-family: var(--font-primary);
+  font-size: 0.95rem;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  transition: var(--transition);
+}
+
+.select-wrapper select:focus {
+  outline: none;
+  border-color: var(--accent-red);
+}
+
+.select-wrapper::after {
+  content: '\f107';
+  font-family: 'Font Awesome 6 Free';
+  font-weight: 900;
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--accent-gold);
+  pointer-events: none;
+}
+
+/* --- Squad Grid --- */
+.squad-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.player-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-card);
+  border: 1px solid var(--border-glass);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+  transition: var(--transition);
+}
+
+.player-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--accent-red);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+}
+
+.player-badge-nationality {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 3px 8px;
+  border-radius: 3px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.player-badge-nationality.overseas {
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
+}
+
+.player-image-box {
+  height: 250px;
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--bg-secondary), var(--bg-primary));
+  position: relative;
+}
+
+.player-image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.player-card:hover .player-image-box img {
+  transform: scale(1.06);
+}
+
+.player-image-box::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 50%;
+  background: linear-gradient(to top, rgba(11, 10, 10, 0.95), transparent);
+}
+
+.player-num-bg {
+  position: absolute;
+  bottom: -10px;
+  right: 15px;
+  font-family: var(--font-display);
+  font-size: 4rem;
+  font-weight: 900;
+  color: rgba(255, 255, 255, 0.05);
+  line-height: 1;
+}
+
+.player-card-body {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: rgba(11, 10, 10, 0.95);
+}
+
+.player-card-body h3 {
+  font-size: 1.3rem;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.player-card-role {
+  color: var(--accent-gold);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.player-card-details {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.player-card-details span strong {
+  color: #fff;
+}
+
+.player-card-btn {
+  margin-top: auto;
+  width: 100%;
+  padding: 10px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-glass);
+  color: var(--text-primary);
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.player-card-btn:hover {
+  background: var(--accent-red);
+  border-color: var(--accent-red);
+  box-shadow: var(--glow-red);
+  color: #fff;
+}
+
+/* --- Squad Statistics Overview --- */
+.squad-breakdown {
+  margin-top: 50px;
+}
+
+.breakdown-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.breakdown-text h3 {
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  color: var(--accent-gold);
+}
+
+.breakdown-text p {
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+}
+
+.breakdown-charts {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.progress-bar-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.progress-track {
+  width: 100%;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-red), var(--accent-gold));
+  border-radius: 5px;
+  transition: width 1s ease-out;
+}
+
+/* --- Player Detail Modal --- */
+.player-modal-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 30px;
+  margin-top: 15px;
+}
+
+.modal-player-img {
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border-glass);
+}
+
+.modal-player-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.modal-player-info {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.modal-player-header {
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding-bottom: 15px;
+}
+
+.modal-player-header h2 {
+  font-size: 2rem;
+  text-transform: uppercase;
+  color: #fff;
+  line-height: 1.1;
+}
+
+.modal-player-header .role-title {
+  color: var(--accent-gold);
+  font-size: 1rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-top: 5px;
+}
+
+.modal-stats-table {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.modal-stat-box {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-glass);
+  border-radius: 6px;
+  padding: 15px 10px;
+  text-align: center;
+}
+
+.modal-stat-val {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--accent-red);
+}
+
+.modal-stat-lbl {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.modal-player-bio {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 1024px) {
+  .squad-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .leadership-spotlight {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .squad-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .filter-bar {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  .leader-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+  }
+  .leader-img-wrapper {
+    width: 140px;
+    height: 160px;
+  }
+  .player-modal-grid {
+    grid-template-columns: 1fr;
+  }
+  .breakdown-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .squad-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,509 @@
+/* 
+=========================================
+  ROYAL CHALLENGERS BENGALURU - MATCHES
+  Match Center Stylesheet
+=========================================
+*/
+
+/* --- Featured Match Banner --- */
+.featured-match {
+  margin-bottom: 60px;
+}
+
+.featured-match-card {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  background: linear-gradient(135deg, rgba(30, 24, 24, 0.75) 0%, rgba(15, 10, 10, 0.85) 100%);
+  border: 1px solid var(--accent-red);
+}
+
+.featured-header {
+  font-size: 0.85rem;
+  color: var(--accent-gold);
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.featured-header span.live-badge {
+  background: var(--accent-red);
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-size: 0.75rem;
+  animation: pulse-glow 1.5s infinite;
+}
+
+.featured-teams {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.feat-team {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  flex: 1;
+}
+
+.feat-logo {
+  width: 100px;
+  height: 100px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-glass);
+  border-radius: 50%;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: var(--transition);
+}
+
+.feat-team:hover .feat-logo {
+  transform: scale(1.08);
+  border-color: var(--accent-red);
+}
+
+.feat-team h3 {
+  font-size: 1.6rem;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.feat-vs {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  color: var(--accent-gold);
+  font-weight: 900;
+}
+
+.featured-details {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 25px;
+  width: 100%;
+  max-width: 500px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.feat-detail-item i {
+  color: var(--accent-gold);
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.featured-actions {
+  margin-top: 30px;
+  display: flex;
+  gap: 15px;
+}
+
+/* --- Tabs --- */
+.match-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.tab-btn {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-glass);
+  color: var(--text-secondary);
+  padding: 12px 30px;
+  border-radius: 5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-family: var(--font-primary);
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.tab-btn:hover {
+  color: #fff;
+  border-color: var(--accent-gold);
+}
+
+.tab-btn.active {
+  background: var(--accent-red);
+  color: #fff;
+  border-color: var(--accent-red);
+  box-shadow: var(--glow-red);
+}
+
+/* --- Matches List --- */
+.matches-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 50px;
+}
+
+.match-row {
+  display: grid;
+  grid-template-columns: 1.2fr 2fr 1fr;
+  align-items: center;
+  padding: 20px 30px;
+  gap: 20px;
+}
+
+.match-row-date {
+  font-size: 0.95rem;
+}
+
+.match-row-date strong {
+  color: var(--accent-gold);
+  display: block;
+  font-size: 1.1rem;
+}
+
+.match-row-teams {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  justify-content: center;
+}
+
+.row-team {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 1.05rem;
+}
+
+.row-team img {
+  width: 32px;
+  height: 32px;
+}
+
+.row-vs {
+  color: var(--text-muted);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.match-row-info {
+  text-align: right;
+}
+
+.match-row-info .venue {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.match-row-info .btn-action {
+  padding: 6px 15px;
+  font-size: 0.75rem;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid var(--border-glass);
+  border-radius: 4px;
+  text-transform: uppercase;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+  color: #fff;
+}
+
+.match-row-info .btn-action:hover {
+  background: var(--accent-red);
+  border-color: var(--accent-red);
+  box-shadow: var(--glow-red);
+}
+
+.match-row-result {
+  color: var(--accent-gold);
+  font-weight: 700;
+  font-size: 0.95rem;
+  display: block;
+  margin-top: 5px;
+}
+
+.match-row-result.lost {
+  color: var(--text-muted);
+}
+
+/* --- Schedule Calendar & Venues Layout --- */
+.match-secondary-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+/* Calendar Card */
+.calendar-card {
+  padding: 25px;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  text-align: center;
+}
+
+.calendar-day-name {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  padding-bottom: 8px;
+}
+
+.calendar-day {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255,255,255,0.05);
+  border-radius: 4px;
+  aspect-ratio: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.9rem;
+  font-weight: 500;
+  position: relative;
+  cursor: default;
+  transition: var(--transition);
+}
+
+.calendar-day.empty {
+  background: transparent;
+  border: none;
+}
+
+.calendar-day.match-day {
+  background: rgba(236, 28, 36, 0.15);
+  border-color: var(--accent-red);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: inset 0 0 8px rgba(236, 28, 36, 0.2);
+}
+
+.calendar-day.match-day:hover {
+  background: var(--accent-red);
+  box-shadow: var(--glow-red);
+  transform: scale(1.08);
+}
+
+.calendar-day.match-day::after {
+  content: '';
+  position: absolute;
+  bottom: 4px;
+  width: 4px;
+  height: 4px;
+  background: var(--accent-gold);
+  border-radius: 50%;
+}
+
+.calendar-legend {
+  display: flex;
+  justify-content: flex-start;
+  gap: 15px;
+  margin-top: 15px;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend-color {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+/* Venue Section */
+.venue-details h3 {
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  color: var(--accent-gold);
+}
+
+.venue-card-small {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.venue-thumb-small {
+  width: 100px;
+  height: 100px;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid var(--border-glass);
+}
+
+.venue-thumb-small img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.venue-info-small {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.venue-info-small h4 {
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.venue-info-small p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.pitch-report-tag {
+  background: rgba(229, 193, 88, 0.1);
+  border: 1px solid var(--accent-gold);
+  color: var(--accent-gold);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+  display: inline-block;
+  align-self: flex-start;
+  margin-top: 4px;
+}
+
+/* --- Scorecard Modal Specifics --- */
+.modal-scorecard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.scorecard-side {
+  background: rgba(255,255,255,0.02);
+  border: 1px solid var(--border-glass);
+  border-radius: 6px;
+  padding: 15px;
+}
+
+.scorecard-side h4 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+}
+
+.scorecard-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.85rem;
+}
+
+.scorecard-item {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px dashed rgba(255,255,255,0.03);
+  padding-bottom: 4px;
+}
+
+.scorecard-item span.runs {
+  font-weight: 700;
+  color: #fff;
+}
+
+.modal-match-summary-block {
+  text-align: center;
+  padding: 15px;
+  background: rgba(236,28,36,0.05);
+  border: 1px solid var(--border-red);
+  border-radius: 6px;
+  margin-top: 20px;
+  font-size: 0.95rem;
+  color: var(--accent-gold);
+  font-weight: 700;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 1024px) {
+  .featured-teams {
+    gap: 30px;
+  }
+  .match-secondary-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .featured-teams {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .featured-details {
+    grid-template-columns: 1fr;
+    text-align: left;
+    gap: 12px;
+  }
+  .feat-detail-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .feat-detail-item i {
+    margin-bottom: 0;
+  }
+  .match-row {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 20px;
+  }
+  .match-row-teams {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .match-row-info {
+    text-align: center;
+  }
+  .modal-scorecard-grid {
+    grid-template-columns: 1fr;
+  }
+}

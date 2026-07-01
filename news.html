@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Stay updated with the latest team news, match reports, training diaries, press conferences, and photo galleries of RCB.">
+  <title>RCB Newsroom | Latest News & Media</title>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- AOS Animations -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/news.css">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader">
+    <div class="loader-logo">NEWSROOM</div>
+    <div class="loader-bar">
+      <div class="loader-progress"></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="logo-container">
+      <div class="logo-text">
+        RCB FANS
+        <span class="sub">PLAY BOLD</span>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="squad.html">Squad</a>
+      <a href="matches.html">Matches</a>
+      <a href="stats.html">Stats</a>
+      <a href="history.html">History</a>
+      <a href="news.html" class="active">News</a>
+      <a href="fans.html">Fan Zone</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-controls">
+      <button class="theme-toggler" id="theme-toggler" title="Switch Theme">
+        <i class="fa-solid fa-circle-half-stroke"></i>
+      </button>
+      <div class="menu-toggle">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <h1 data-aos="zoom-in">News & Media</h1>
+    <p data-aos="fade-up" data-aos-delay="200">Match Reports, Press Conferences, & Exclusive Galleries</p>
+  </section>
+
+  <!-- News Section -->
+  <section class="news-list-section">
+    <!-- Category Filters -->
+    <div class="category-filters" data-aos="fade-up">
+      <span class="filter-tag active" onclick="filterNews('all')">All News</span>
+      <span class="filter-tag" onclick="filterNews('match')">Match Reports</span>
+      <span class="filter-tag" onclick="filterNews('training')">Training Logs</span>
+      <span class="filter-tag" onclick="filterNews('press')">Press Box</span>
+    </div>
+
+    <!-- News Grid -->
+    <div class="news-parent-grid" id="news-grid">
+      <!-- Article 1 -->
+      <article class="news-card glass-card" data-category="training" data-aos="fade-up">
+        <div class="news-thumb">
+          <span class="news-tag">Training Logs</span>
+          <img src="images/stadium-bg.jpg" alt="Training Session">
+        </div>
+        <div class="news-body">
+          <div class="news-meta">
+            <span><i class="fa-regular fa-calendar"></i> June 24, 2026</span>
+            <span><i class="fa-regular fa-clock"></i> 5 min read</span>
+          </div>
+          <h3 class="news-title">Intense Nets Session Underway as RCB Prepares for Mumbai Clash</h3>
+          <p class="news-desc">The squad hit the nets early today, focusing on death bowling and power-hitting drills under head coach Andy Flower. Virat Kohli looked in stellar touch against spin.</p>
+          <div class="news-share-box">
+            <span>Share:</span>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Article 2 -->
+      <article class="news-card glass-card" data-category="press" data-aos="fade-up" data-aos-delay="100">
+        <div class="news-thumb">
+          <span class="news-tag">Press Box</span>
+          <img src="images/stadium-bg.jpg" alt="Press Conference">
+        </div>
+        <div class="news-body">
+          <div class="news-meta">
+            <span><i class="fa-regular fa-calendar"></i> June 22, 2026</span>
+            <span><i class="fa-regular fa-clock"></i> 8 min read</span>
+          </div>
+          <h3 class="news-title">Captain Faf du Plessis Emphasizes 'Fearless T20' Mindset</h3>
+          <p class="news-desc">During the pre-match press conference, Faf outlined the team's tactical shifts, aiming to dominate powerplays and encourage younger batsmen to play their natural shots.</p>
+          <div class="news-share-box">
+            <span>Share:</span>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Article 3 -->
+      <article class="news-card glass-card" data-category="match" data-aos="fade-up" data-aos-delay="200">
+        <div class="news-thumb">
+          <span class="news-tag">Match Reports</span>
+          <img src="images/stadium-bg.jpg" alt="WPL Cup Win">
+        </div>
+        <div class="news-body">
+          <div class="news-meta">
+            <span><i class="fa-regular fa-calendar"></i> June 18, 2026</span>
+            <span><i class="fa-regular fa-clock"></i> 4 min read</span>
+          </div>
+          <h3 class="news-title">How RCB Women Clinched the WPL Championship</h3>
+          <p class="news-desc">A tactical review of RCB Women's championship-winning bowl-out defense against Delhi Capitals, showcasing spin masterclasses and calm chases by Smriti Mandhana.</p>
+          <div class="news-share-box">
+            <span>Share:</span>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Article 4 -->
+      <article class="news-card glass-card" data-category="press" data-aos="fade-up">
+        <div class="news-thumb">
+          <span class="news-tag">Press Box</span>
+          <img src="images/stadium-bg.jpg" alt="Virat Interview">
+        </div>
+        <div class="news-body">
+          <div class="news-meta">
+            <span><i class="fa-regular fa-calendar"></i> June 15, 2026</span>
+            <span><i class="fa-regular fa-clock"></i> 10 min read</span>
+          </div>
+          <h3 class="news-title">Virat Kohli Speaks on Loyalty to RCB Fans and Future Ambitions</h3>
+          <p class="news-desc">In an exclusive one-on-one, Virat Kohli discusses his emotional connection with Chinnaswamy crowds, WPL inspiration, and his vision for the men's team success.</p>
+          <div class="news-share-box">
+            <span>Share:</span>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Article 5 -->
+      <article class="news-card glass-card" data-category="training" data-aos="fade-up" data-aos-delay="100">
+        <div class="news-thumb">
+          <span class="news-tag">Training Logs</span>
+          <img src="images/stadium-bg.jpg" alt="Team bonding">
+        </div>
+        <div class="news-body">
+          <div class="news-meta">
+            <span><i class="fa-regular fa-calendar"></i> June 10, 2026</span>
+            <span><i class="fa-regular fa-clock"></i> 3 min read</span>
+          </div>
+          <h3 class="news-title">Behind the Scenes: Squad Enjoys Team Bonding Retreat</h3>
+          <p class="news-desc">Taking a quick break from hard yards, the Challengers squad spent a day playing team games and sharing strategies at a resort, bolstering group synergy and mindset.</p>
+          <div class="news-share-box">
+            <span>Share:</span>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Article 6 -->
+      <article class="news-card glass-card" data-category="match" data-aos="fade-up" data-aos-delay="200">
+        <div class="news-thumb">
+          <span class="news-tag">Match Reports</span>
+          <img src="images/stadium-bg.jpg" alt="Match report">
+        </div>
+        <div class="news-body">
+          <div class="news-meta">
+            <span><i class="fa-regular fa-calendar"></i> June 05, 2026</span>
+            <span><i class="fa-regular fa-clock"></i> 6 min read</span>
+          </div>
+          <h3 class="news-title">Match Report: Siraj's 4-Wicket Haul Demolishes PBKS</h3>
+          <p class="news-desc">A detailed analysis of RCB's opening defense victory at home. Mohammed Siraj's devastating opening spell (4/21) triggers a top-order collapse, defending 206 easily.</p>
+          <div class="news-share-box">
+            <span>Share:</span>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Video Highlights -->
+  <section class="videos-section">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-subtitle">Challengers TV</span>
+      <h2 class="section-title">Video Highlights</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="videos-grid">
+      <!-- Video 1 -->
+      <div class="video-card glass-card" data-aos="fade-up">
+        <div class="video-thumb-wrapper">
+          <span class="video-play-btn"><i class="fa-solid fa-play"></i></span>
+          <span class="video-duration">8:45</span>
+          <img src="images/stadium-bg.jpg" alt="Match Highlights">
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Match Highlights</span>
+          <h3 class="video-title">RCB vs CSK - Last Over Finish Highlights</h3>
+        </div>
+      </div>
+
+      <!-- Video 2 -->
+      <div class="video-card glass-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="video-thumb-wrapper">
+          <span class="video-play-btn"><i class="fa-solid fa-play"></i></span>
+          <span class="video-duration">12:30</span>
+          <img src="images/stadium-bg.jpg" alt="Press Conference Video">
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Press Room</span>
+          <h3 class="video-title">Post-Match Presser: Faf & Andy Flower Review Seam Game</h3>
+        </div>
+      </div>
+
+      <!-- Video 3 -->
+      <div class="video-card glass-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="video-thumb-wrapper">
+          <span class="video-play-btn"><i class="fa-solid fa-play"></i></span>
+          <span class="video-duration">5:15</span>
+          <img src="images/stadium-bg.jpg" alt="Behind the scenes">
+        </div>
+        <div class="video-info">
+          <span class="video-tag">Bold Diaries</span>
+          <h3 class="video-title">Travel Diary: Squad Touches Down in Chennai for Next Match</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery -->
+  <section class="gallery-section">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-subtitle">Snapshot Fortress</span>
+      <h2 class="section-title">Photo Gallery</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="gallery-grid">
+      <!-- Photo 1 -->
+      <div class="gallery-item" data-aos="zoom-in" onclick="alert('Image expanded (Demo)')">
+        <img src="images/stadium-bg.jpg" alt="Training Pic">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+      
+      <!-- Photo 2 -->
+      <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100" onclick="alert('Image expanded (Demo)')">
+        <img src="images/stadium-bg.jpg" alt="Match Pic">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+
+      <!-- Photo 3 -->
+      <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200" onclick="alert('Image expanded (Demo)')">
+        <img src="images/stadium-bg.jpg" alt="Fan Pic">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+
+      <!-- Photo 4 -->
+      <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300" onclick="alert('Image expanded (Demo)')">
+        <img src="images/stadium-bg.jpg" alt="Celebration Pic">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+
+      <!-- Photo 5 -->
+      <div class="gallery-item" data-aos="zoom-in" onclick="alert('Image expanded (Demo)')">
+        <img src="images/stadium-bg.jpg" alt="Coach Pic">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+
+      <!-- Photo 6 -->
+      <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100" onclick="alert('Image expanded (Demo)')">
+        <img src="images/stadium-bg.jpg" alt="Stadium Night Pic">
+        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>RCB Fans</h3>
+        <p class="footer-desc">This is an unofficial premium fan portal dedicated to Royal Challengers Bengaluru. Designed for fans who believe in the red and gold, because once a Challenger, always a Challenger.</p>
+        <div class="footer-socials">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="squad.html">Squad</a></li>
+          <li><a href="matches.html">Match Center</a></li>
+          <li><a href="stats.html">Stats Dashboard</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Community</h3>
+        <ul>
+          <li><a href="history.html">Legacy & History</a></li>
+          <li><a href="news.html">Newsroom</a></li>
+          <li><a href="fans.html">Fan Zone</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Newsletter</h3>
+        <form class="newsletter-form">
+          <p>Join our newsletter community to get weekly team briefs and player stories.</p>
+          <div class="newsletter-input-group">
+            <input type="email" placeholder="Your email" required>
+            <button type="submit"><i class="fa-solid fa-envelope"></i></button>
+          </div>
+        </form>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 RCB Fan Portal. Built for passionate fans. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="https://www.royalchallengers.com/" target="_blank">Official RCB Site <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.75rem;"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Live Score Widget -->
+  <div class="live-score-widget" id="live-score-widget">
+    <!-- Populated globally by main.js -->
+  </div>
+
+  <!-- Back to top button -->
+  <div class="back-to-top" id="back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/AOS/2.3.4/aos.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+    });
+
+    // Category Filter script
+    function filterNews(category) {
+      // Toggle active tags
+      const tags = document.querySelectorAll(".filter-tag");
+      tags.forEach(tag => tag.classList.remove("active"));
+      event.target.classList.add("active");
+
+      // Show/Hide cards
+      const cards = document.querySelectorAll(".news-parent-grid .news-card");
+      cards.forEach(card => {
+        if (category === "all" || card.getAttribute("data-category") === category) {
+          card.style.display = "flex";
+          // Re-trigger AOS-like fade
+          card.style.opacity = "0";
+          setTimeout(() => {
+            card.style.opacity = "1";
+            card.style.transition = "opacity 0.4s ease";
+          }, 50);
+        } else {
+          card.style.display = "none";
+        }
+      });
+    }
+  </script>
+</body>
+</html>

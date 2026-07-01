@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Detailed performance statistics, career rankings, win/loss charts, and record partnerships of Royal Challengers Bengaluru.">
+  <title>RCB Stats | Performance Dashboard</title>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- AOS Animations -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/stats.css">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader">
+    <div class="loader-logo">STATISTICS</div>
+    <div class="loader-bar">
+      <div class="loader-progress"></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="logo-container">
+      <div class="logo-text">
+        RCB FANS
+        <span class="sub">PLAY BOLD</span>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="squad.html">Squad</a>
+      <a href="matches.html">Matches</a>
+      <a href="stats.html" class="active">Stats</a>
+      <a href="history.html">History</a>
+      <a href="news.html">News</a>
+      <a href="fans.html">Fan Zone</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-controls">
+      <button class="theme-toggler" id="theme-toggler" title="Switch Theme">
+        <i class="fa-solid fa-circle-half-stroke"></i>
+      </button>
+      <div class="menu-toggle">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <h1 data-aos="zoom-in">Performance Hub</h1>
+    <p data-aos="fade-up" data-aos-delay="200">Interactive Analytics & Historic IPL Records</p>
+  </section>
+
+  <!-- Key Metrics Row -->
+  <section class="metrics-section">
+    <div class="metrics-row">
+      <!-- Metric 1 -->
+      <div class="metric-card glass-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="metric-icon"><i class="fa-solid fa-chart-line"></i></div>
+        <div class="metric-value">+0.588</div>
+        <div class="metric-label">Net Run Rate (NRR)</div>
+      </div>
+      
+      <!-- Metric 2 -->
+      <div class="metric-card glass-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="metric-icon"><i class="fa-solid fa-percentage"></i></div>
+        <div class="metric-value">64%</div>
+        <div class="metric-label">Win/Loss Ratio (2025)</div>
+      </div>
+      
+      <!-- Metric 3 -->
+      <div class="metric-card glass-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="metric-icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+        <div class="metric-value">263/5</div>
+        <div class="metric-label">Highest Innings Total</div>
+      </div>
+      
+      <!-- Metric 4 -->
+      <div class="metric-card critical glass-card" data-aos="fade-up" data-aos-delay="400">
+        <div class="metric-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+        <div class="metric-value">49</div>
+        <div class="metric-label">Lowest Innings Total</div>
+      </div>
+    </div>
+
+    <!-- Charts Grid -->
+    <div class="charts-grid">
+      <!-- Chart 1: Win/Loss Ratio -->
+      <div class="chart-card glass-card" data-aos="fade-right">
+        <div class="chart-header">
+          <h3>Win / Loss Breakdown</h3>
+          <div class="chart-filters">
+            <span class="chart-filter-btn active">All Time</span>
+          </div>
+        </div>
+        <div class="chart-container">
+          <canvas id="winLossChart"></canvas>
+        </div>
+      </div>
+
+      <!-- Chart 2: Season Performance trend -->
+      <div class="chart-card glass-card" data-aos="fade-left">
+        <div class="chart-header">
+          <h3>Season Finish Trend</h3>
+          <div class="chart-filters">
+            <span class="chart-filter-btn active">2019-2025</span>
+          </div>
+        </div>
+        <div class="chart-container">
+          <canvas id="seasonTrendChart"></canvas>
+        </div>
+      </div>
+
+      <!-- Chart 3: Top Run Scorers -->
+      <div class="chart-card glass-card" data-aos="fade-right">
+        <div class="chart-header">
+          <h3>Top Run Scorers</h3>
+          <div class="chart-filters">
+            <span class="chart-filter-btn active">Runs</span>
+          </div>
+        </div>
+        <div class="chart-container">
+          <canvas id="topScorersChart"></canvas>
+        </div>
+      </div>
+
+      <!-- Chart 4: Top Wicket Takers -->
+      <div class="chart-card glass-card" data-aos="fade-left">
+        <div class="chart-header">
+          <h3>Top Wicket Takers</h3>
+          <div class="chart-filters">
+            <span class="chart-filter-btn active">Wickets</span>
+          </div>
+        </div>
+        <div class="chart-container">
+          <canvas id="topWicketsChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tables Grid -->
+    <div class="tables-grid" style="background: rgba(255,255,255,0.01); border-top: 1px solid var(--border-glass); padding-top: 50px;">
+      <!-- Batting Leaderboard Table -->
+      <div class="stats-table-card glass-card" data-aos="fade-right">
+        <h3>Batting Leaderboard</h3>
+        <div class="table-wrapper">
+          <table class="stats-table">
+            <thead>
+              <tr>
+                <th>Player</th>
+                <th>Matches</th>
+                <th>Innings</th>
+                <th>Average</th>
+                <th>Strike Rate</th>
+                <th>Runs</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="player-name-cell">Virat Kohli</td>
+                <td>252</td>
+                <td>244</td>
+                <td>38.72</td>
+                <td>130.52</td>
+                <td class="highlight-num">8004</td>
+              </tr>
+              <tr>
+                <td class="player-name-cell">AB de Villiers</td>
+                <td>156</td>
+                <td>144</td>
+                <td>41.20</td>
+                <td>158.63</td>
+                <td class="highlight-num">4491</td>
+              </tr>
+              <tr>
+                <td class="player-name-cell">Chris Gayle</td>
+                <td>85</td>
+                <td>84</td>
+                <td>43.32</td>
+                <td>152.71</td>
+                <td class="highlight-num">3163</td>
+              </tr>
+              <tr>
+                <td class="player-name-cell">Faf du Plessis</td>
+                <td>54</td>
+                <td>54</td>
+                <td>38.52</td>
+                <td>145.31</td>
+                <td class="highlight-num">1618</td>
+              </tr>
+              <tr>
+                <td class="player-name-cell">Glenn Maxwell</td>
+                <td>52</td>
+                <td>50</td>
+                <td>28.42</td>
+                <td>161.47</td>
+                <td class="highlight-num">1421</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Bowling Leaderboard Table -->
+      <div class="stats-table-card glass-card" data-aos="fade-left">
+        <h3>Bowling Leaderboard</h3>
+        <div class="table-wrapper">
+          <table class="stats-table">
+            <thead>
+              <tr>
+                <th>Player</th>
+                <th>Matches</th>
+                <th>Overs</th>
+                <th>Economy</th>
+                <th>Best Bowling</th>
+                <th>Wickets</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="player-name-cell">Yuzvendra Chahal</td>
+                <td>113</td>
+                <td>408</td>
+                <td>7.58</td>
+                <td>4/25</td>
+                <td class="highlight-num">139</td>
+              </tr>
+              <tr>
+                <td class="player-name-cell">Mohammed Siraj</td>
+                <td>93</td>
+                <td>338</td>
+                <td>8.44</td>
+                <td>4/21</td>
+                <td class="highlight-num">93</td>
+              </tr>
+              <tr>
+                <td class="player-name-cell">Harshal Patel</td>
+                <td>56</td>
+                <td>198</td>
+                <td>8.58</td>
+                <td>5/27</td>
+                <td class="highlight-num">85</td>
+              </tr>
+              <tr>
+                <td class="player-name-cell">Anil Kumble</td>
+                <td>42</td>
+                <td>160</td>
+                <td>6.57</td>
+                <td>5/5</td>
+                <td class="highlight-num">72</td>
+              </tr>
+              <tr>
+                <td class="player-name-cell">R. Vinay Kumar</td>
+                <td>64</td>
+                <td>214</td>
+                <td>8.39</td>
+                <td>4/40</td>
+                <td class="highlight-num">72</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Historic Partnerships -->
+    <div class="partnerships-section">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-subtitle">Record Breaking Stand</span>
+        <h2 class="section-title">Highest Partnerships</h2>
+        <div class="section-line"></div>
+      </div>
+      
+      <div class="partnerships-grid">
+        <!-- Partnership 1 -->
+        <div class="partnership-card glass-card" data-aos="fade-up" data-aos-delay="100">
+          <span class="partner-wicket">2nd Wicket Stand</span>
+          <div class="partner-runs">229</div>
+          <div class="partner-players">Virat Kohli & AB de Villiers</div>
+          <div class="partner-opp">vs Gujarat Lions (Bengaluru, 2016)</div>
+        </div>
+        
+        <!-- Partnership 2 -->
+        <div class="partnership-card glass-card" data-aos="fade-up" data-aos-delay="200">
+          <span class="partner-wicket">2nd Wicket Stand</span>
+          <div class="partner-runs">215*</div>
+          <div class="partner-players">Virat Kohli & AB de Villiers</div>
+          <div class="partner-opp">vs Mumbai Indians (Mumbai, 2015)</div>
+        </div>
+        
+        <!-- Partnership 3 -->
+        <div class="partnership-card glass-card" data-aos="fade-up" data-aos-delay="300">
+          <span class="partner-wicket">1st Wicket Stand</span>
+          <div class="partner-runs">167</div>
+          <div class="partner-players">Chris Gayle & Tillakaratne Dilshan</div>
+          <div class="partner-opp">vs Pune Warriors India (Bengaluru, 2013)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>RCB Fans</h3>
+        <p class="footer-desc">This is an unofficial premium fan portal dedicated to Royal Challengers Bengaluru. Designed for fans who believe in the red and gold, because once a Challenger, always a Challenger.</p>
+        <div class="footer-socials">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="squad.html">Squad</a></li>
+          <li><a href="matches.html">Match Center</a></li>
+          <li><a href="stats.html">Stats Dashboard</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Community</h3>
+        <ul>
+          <li><a href="history.html">Legacy & History</a></li>
+          <li><a href="news.html">Newsroom</a></li>
+          <li><a href="fans.html">Fan Zone</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Newsletter</h3>
+        <form class="newsletter-form">
+          <p>Join our newsletter community to get weekly team briefs and player stories.</p>
+          <div class="newsletter-input-group">
+            <input type="email" placeholder="Your email" required>
+            <button type="submit"><i class="fa-solid fa-envelope"></i></button>
+          </div>
+        </form>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 RCB Fan Portal. Built for passionate fans. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="https://www.royalchallengers.com/" target="_blank">Official RCB Site <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.75rem;"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Live Score Widget -->
+  <div class="live-score-widget" id="live-score-widget">
+    <!-- Populated globally by main.js -->
+  </div>
+
+  <!-- Back to top button -->
+  <div class="back-to-top" id="back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </div>
+
+  <!-- Scripts -->
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- AOS Animation Script -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/stats.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+    });
+  </script>
+</body>
+</html>
